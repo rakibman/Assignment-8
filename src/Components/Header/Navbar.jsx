@@ -29,13 +29,13 @@ const Navbar = () => {
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
             <Link className="mr-3 font-bold" to="/">
-              <a>Home</a>
+              Home
             </Link>
             <Link className="mr-3 font-bold" to="/apps">
-              <a>Apps</a>
+              Apps
             </Link>
             <Link className="mr-3 font-bold" to="/installation">
-              <a>Installation</a>
+              Installation
             </Link>
           </ul>
         </div>
@@ -47,18 +47,18 @@ const Navbar = () => {
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal ">
           <Link className="mr-3 font-bold" to="/">
-            <a>Home</a>
+            Home
           </Link>
           <Link className="mr-3 font-bold" to="/apps">
-            <a>Apps</a>
+            Apps
           </Link>
           <Link className="mr-3 font-bold" to="/installation">
-            <a>Installation</a>
+            Installation
           </Link>
         </ul>
       </div>
       <div className="navbar-end">
-        <Link target="_blank" to={'https://github.com/'} className="btn bg-linear-to-r from-[#632ee3] to-[#9f62f2]"> <i class="fa-brands fa-github"></i>Contribute</Link>
+        <Link target="_blank" to={'https://github.com/'} className="btn bg-linear-to-r from-[#632ee3] to-[#9f62f2]"> <i className="fa-brands fa-github"></i>Contribute</Link>
       </div>
     </div>
   );

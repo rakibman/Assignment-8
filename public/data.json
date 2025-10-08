@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen1",
+    "title": "ChatFlow",
+    "companyName": "NimbusSoft",
+    "id": 1,
+    "description": "A chat-based AI assistant for daily tasks",
+    "size": 85,
+    "reviews": 1245,
+    "ratingAvg": 4.2,
+    "downloads": 50,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 395 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen2",
+    "title": "FitTrack Pro",
+    "companyName": "HealthEase",
+    "id": 2,
+    "description": "Track your workouts, sleep, and nutrition",
+    "size": 120,
+    "reviews": 2340,
+    "ratingAvg": 4.6,
+    "downloads": 75,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1180 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen3",
+    "title": "TravelMate",
+    "companyName": "WanderTech",
+    "id": 3,
+    "description": "Plan trips, booking & itinerary in one app",
+    "size": 200,
+    "reviews": 912,
+    "ratingAvg": 4.4,
+    "downloads": 30,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 432 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen4",
+    "title": "BudgetBuddy",
+    "companyName": "MoneyWise",
+    "id": 4,
+    "description": "Manage personal finance and budgets",
+    "size": 95,
+    "reviews": 1580,
+    "ratingAvg": 4.1,
+    "downloads": 42,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 620 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen5",
+    "title": "LearnLang",
+    "companyName": "EduWave",
+    "id": 5,
+    "description": "Learn new languages via interactive lessons",
+    "size": 150,
+    "reviews": 3200,
+    "ratingAvg": 4.8,
+    "downloads": 10,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 2200 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen6",
+    "title": "PhotoMaster",
+    "companyName": "PixelWorks",
+    "id": 6,
+    "description": "Edit photos with AI filters and tools",
+    "size": 180,
+    "reviews": 2710,
+    "ratingAvg": 4.5,
+    "downloads": 65,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1710 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen7",
+    "title": "MindfulMe",
+    "companyName": "ZenSoft",
+    "id": 7,
+    "description": "Meditation & mental wellbeing support",
+    "size": 110,
+    "reviews": 1450,
+    "ratingAvg": 4.3,
+    "downloads": 48,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 230 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 615 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen8",
+    "title": "ShopEase",
+    "companyName": "RetailSphere",
+    "id": 8,
+    "description": "E-commerce & shopping deals app",
+    "size": 140,
+    "reviews": 3950,
+    "ratingAvg": 4.7,
+    "downloads": 12,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 2880 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen9",
+    "title": "FoodieGo",
+    "companyName": "DineTech",
+    "id": 9,
+    "description": "Order food and discover restaurants",
+    "size": 125,
+    "reviews": 5020,
+    "ratingAvg": 4.6,
+    "downloads": 15,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 3820 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen10",
+    "title": "NewsPulse",
+    "companyName": "MediaFlow",
+    "id": 10,
+    "description": "Curated articles and news feed",
+    "size": 100,
+    "reviews": 2180,
+    "ratingAvg": 4.0,
+    "downloads": 54,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 745 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen11",
+    "title": "WeatherWise",
+    "companyName": "SkyNet",
+    "id": 11,
+    "description": "Real-time weather forecasts & alerts",
+    "size": 80,
+    "reviews": 1620,
+    "ratingAvg": 4.4,
+    "downloads": 47,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 550 },
+      { "name": "5 star", "count": 750 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen12",
+    "title": "SleepBetter",
+    "companyName": "DreamLabs",
+    "id": 12,
+    "description": "Sleep tracking & relaxing sounds",
+    "size": 95,
+    "reviews": 2005,
+    "ratingAvg": 4.5,
+    "downloads": 60,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 215 },
+      { "name": "4 star", "count": 550 },
+      { "name": "5 star", "count": 1155 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen13",
+    "title": "TaskMaster",
+    "companyName": "ProdTech",
+    "id": 13,
+    "description": "Task management & productivity tools",
+    "size": 130,
+    "reviews": 3420,
+    "ratingAvg": 4.3,
+    "downloads": 80,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1940 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen14",
+    "title": "RideShareX",
+    "companyName": "TransitPro",
+    "id": 14,
+    "description": "Car / bike ride sharing & bookings",
+    "size": 175,
+    "reviews": 2780,
+    "ratingAvg": 4.2,
+    "downloads": 95,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1330 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen15",
+    "title": "LanguageChat",
+    "companyName": "LinguaTech",
+    "id": 15,
+    "description": "Chat with native speakers to learn language",
+    "size": 145,
+    "reviews": 2240,
+    "ratingAvg": 4.6,
+    "downloads": 55,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1260 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen16",
+    "title": "Eventify",
+    "companyName": "GatherHub",
+    "id": 16,
+    "description": "Find & manage local events and tickets",
+    "size": 160,
+    "reviews": 1580,
+    "ratingAvg": 4.0,
+    "downloads": 37,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 540 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen17",
+    "title": "PetCare",
+    "companyName": "AnimalSoft",
+    "id": 17,
+    "description": "Pet health, reminders & care advice",
+    "size": 115,
+    "reviews": 1320,
+    "ratingAvg": 4.2,
+    "downloads": 29,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 240 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 485 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen18",
+    "title": "LocalDeals",
+    "companyName": "OfferNet",
+    "id": 18,
+    "description": "Discover local coupons & offers near you",
+    "size": 105,
+    "reviews": 2100,
+    "ratingAvg": 4.3,
+    "downloads": 43,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1140 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen19",
+    "title": "SecureVault",
+    "companyName": "SafeTech",
+    "id": 19,
+    "description": "Encrypt your files and manage passwords",
+    "size": 90,
+    "reviews": 1780,
+    "ratingAvg": 4.1,
+    "downloads": 35,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 645 }
+    ]
+  },
+  {
+    "image": "https://source.unsplash.com/featured/?app,screen20",
+    "title": "NewsHub",
+    "companyName": "PulseMedia",
+    "id": 20,
+    "description": "All news, topics & sources in one feed",
+    "size": 130,
+    "reviews": 2640,
+    "ratingAvg": 4.4,
+    "downloads": 63,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1320 }
+    ]
+  }
+]
