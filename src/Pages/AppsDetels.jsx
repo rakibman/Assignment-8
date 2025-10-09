@@ -1,10 +1,12 @@
 import React, { useState } from "react";
-import { useParams } from "react-router";
+import { Link, useParams } from "react-router";
 import useData from "../useData.js/useData";
 import dawnloadimg from "../assets/icon-downloads.png";
 import starimg from "../assets/icon-ratings.png";
 import reviewimg from "../assets/icon-review.png";
 import Chart from "../Components/Others/Chart";
+import { updateApps } from "../Utills/LocalStorage";
+import { ToastContainer, toast } from 'react-toastify';
 
 const AppsDetels = () => {
   const { id } = useParams();
@@ -12,10 +14,10 @@ const AppsDetels = () => {
   const app = apps.find((a) => String(a.id) === id);
   const [install, setInstall] = useState(true);
   const handelInstall = () => {
-    setInstall(false);
-    alert("test");
-  };
-
+    setInstall(install ? false : true);
+    updateApps(app);
+    toast("Wow so easy!");
+  }; 
   return (
     <div className="max-w-[1200px] mx-auto px-4">
       <div className=" my-3 flex gap-9 border-b-2 border-gray-400">
@@ -49,12 +51,14 @@ const AppsDetels = () => {
               <h1 className="text-3xl font-bold">{app?.reviews}K</h1>
             </div>
           </div>
-          <button
+          <Link
+            disabled={!install}
             onClick={() => handelInstall(app)}
             className="btn btn-success my-4"
           >
             {install ? `Install Now (${app?.size} MB)` : "installed"}
-          </button>
+          </Link>
+          <ToastContainer />
         </div>
       </div>
       <div className="h-[400px]">
