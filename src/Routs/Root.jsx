@@ -4,16 +4,18 @@ import ErrorPage from "../Pages/ErrorPage";
 import Home from "../Pages/Home";
 import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
+import AppsDetels from "../Pages/AppsDetels";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-    Component: MainLayout,
-    errorElement: ErrorPage,
+    Component: MainLayout, 
     children: [
       { path: "/", Component: Home },
       { path: "/apps", Component: Apps },
       { path: "/installation", Component: Installation },
+      { path: "/appdetels/:id", Component: AppsDetels },
+      { path: "*", Component: ErrorPage },
     ],
   },
 ]);

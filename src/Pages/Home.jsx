@@ -4,7 +4,7 @@ import appStore from "../assets/apple-app-store-icon.png";
 import heroPng from "../assets/hero.png";
 import { Link } from "react-router";
 import useData from "../useData.js/useData";
-import AppsCard from "../Components/AppsCard";
+import AppsCard from "../Components/Others/AppsCard";
 
 const Home = () => {
   const apps = useData();
@@ -17,7 +17,7 @@ const Home = () => {
           We Build <br />
           <span className="text-[#632ee3]">Productive</span> Apps
         </h1>
-        <p className="text-gray-300">
+        <p className="text-gray-500">
           AtHERO.IO, we craft innovative apps designed to make everyday life
           simpler, smarter, and more exciting. <br /> Our goal is to turn your
           ideas into digital experiences that truly make an impact.
@@ -68,24 +68,25 @@ const Home = () => {
         </div>
       </div>
       <div className="max-w-[1200px] mx-auto text-center">
-        <h1 className="text-2xl font-bold">Trending Apps</h1>
-        <p className="text-gray-500">
-          Explore All Trending Apps on the Market developed by us
-        </p>
+        <div className="my-3.5">
+          <h1 className="text-2xl font-bold">Trending Apps</h1>
+          <p className="text-gray-500">
+            Explore All Trending Apps on the Market developed by us
+          </p>
+        </div>
         <div className="grid md:grid-cols-4 ">
           {slicedApp.map((p) => (
             <AppsCard key={p.id} p={p}></AppsCard>
           ))}
-
-          <div className="mx-auto">
-            <Link
-              to={"/apps"}
-              className=" btn bg-linear-to-r from-[#632ee3] to-[#9f62f2]"
-            >
-              {" "}
-              Show All
-            </Link>
-          </div>
+        </div>
+        <div className="text-center my-4">
+          <Link
+            to={"/apps"}
+            className=" btn bg-linear-to-r from-[#632ee3] to-[#9f62f2] "
+          >
+            {" "}
+            Show All
+          </Link>
         </div>
       </div>
     </div>

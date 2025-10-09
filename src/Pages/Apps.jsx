@@ -1,10 +1,16 @@
-import React from "react";
+import React, { useState } from "react";
 import useData from "../useData.js/useData";
-import AppsCard from "../Components/AppsCard";
+import AppsCard from "../Components/Others/AppsCard";
+import NofoundError from "./NofoundError";
 
 const Apps = () => {
   const apps = useData();
-//   console.log(apps);
+  const [search, setSearch] = useState("");
+  const term = search.trim().toLocaleLowerCase();
+
+  const searchApps = term
+    ? apps.filter((app) => app.title.toLocaleLowerCase().includes(term))
+    : apps;
   return (
     <div className="max-w-[1200px] mx-auto px-3 my-4">
       <div className="text-center my-5">
@@ -14,7 +20,7 @@ const Apps = () => {
         </p>
       </div>
       <div className="flex justify-between items-center my-4">
-        <h1 className="font-bold">({apps.length}) Apps Found</h1>
+        <h1 className="font-bold">({searchApps.length}) Apps Found</h1>
         <label className="input">
           <svg
             className="h-[1em] opacity-50"
@@ -32,14 +38,23 @@ const Apps = () => {
               <path d="m21 21-4.3-4.3"></path>
             </g>
           </svg>
-          <input type="search" required placeholder="Search" />
+          <input
+            onChange={(e) => setSearch(e.target.value)}
+            type="search"
+            placeholder="Search Product"
+          />
         </label>
       </div>
-      <div className="grid md:grid-cols-2 lg:grid-cols-4">
-        {
-            apps.map(p=> <AppsCard key={p.id} p={p}></AppsCard>)
-        }
-      </div>
+
+      {searchApps.length === 0 ? (
+        <NofoundError></NofoundError>
+      ) : (
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+          {searchApps.map((p) => (
+            <AppsCard key={p.id} p={p} />
+          ))}
+        </div>
+      )}
     </div>
   );
 };
