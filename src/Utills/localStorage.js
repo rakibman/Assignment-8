@@ -13,6 +13,7 @@ export const updateApps = (app) => {
   try {
     const isDuplicate = apps.some((a) => a.id === app.id);
     if (isDuplicate) return alert("This apps already Installed");
+
     const updatedApps = [...apps, app];
     localStorage.setItem("installed", JSON.stringify(updatedApps));
   } catch (err) {

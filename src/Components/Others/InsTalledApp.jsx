@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const InsTalledApp = ({p,handelRemove}) => {
     return (
@@ -23,7 +24,7 @@ const InsTalledApp = ({p,handelRemove}) => {
               </div>
             </div>
             <div>
-              <button onClick={()=>handelRemove(p.id)} className="btn bg-[#00D390]">Uninstall</button>
+              <Link onClick={()=>handelRemove(p.id)} className="btn bg-[#00D390]">Uninstall</Link>
             </div>
           </div>
     );

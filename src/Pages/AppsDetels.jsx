@@ -1,24 +1,35 @@
 import React, { useState } from "react";
 import { Link, useParams } from "react-router";
-import useData from "../useData.js/useData";
 import dawnloadimg from "../assets/icon-downloads.png";
 import starimg from "../assets/icon-ratings.png";
 import reviewimg from "../assets/icon-review.png";
 import Chart from "../Components/Others/Chart";
 import { updateApps } from "../Utills/LocalStorage";
-import { ToastContainer, toast } from 'react-toastify';
+import { ToastContainer, toast } from "react-toastify";
+import ErrorPage from "./ErrorPage";
+import useData from "../Utills/useData";
 
 const AppsDetels = () => {
   const { id } = useParams();
-  const apps = useData();
+  const { apps } = useData();
+
   const app = apps.find((a) => String(a.id) === id);
   const [install, setInstall] = useState(true);
-  const handelInstall = () => {
-    setInstall(install ? false : true);
+  const handelInstall = (app) => {
+    // console.log(lcData);
     updateApps(app);
-    toast("Wow so easy!");
-  }; 
-  return (
+    toast("Apps Installed");
+    InstallCtl(app);
+  };
+  const InstallCtl = (app) => {
+    const lcsData = JSON.parse(localStorage.getItem("installed"));
+    const data = lcsData.some((a) => a.id !== app.id);
+    data ? setInstall(false) : setInstall(true);
+    // console.log(data);
+  };
+  return !app ? (
+    <ErrorPage></ErrorPage>
+  ) : (
     <div className="max-w-[1200px] mx-auto px-4">
       <div className=" my-3 flex gap-9 border-b-2 border-gray-400">
         <div className="max-w-1/3">

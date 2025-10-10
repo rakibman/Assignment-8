@@ -2,12 +2,14 @@ import { useState } from "react";
 import { loadApps, romeveFromInstall } from "../Utills/LocalStorage";
 import NofoundError from "./NofoundError";
 import InsTalledApp from "../Components/Others/InsTalledApp";
+import { ToastContainer, toast } from "react-toastify";
 
 const Installation = () => {
   const [installedapp, setInstalledapp] = useState(() => loadApps());
   const [sortApps, setSortApps] = useState("none");
 
   const handelRemove = (id) => {
+    toast("Apps Installed");
     romeveFromInstall(id);
     setInstalledapp((prev) => prev.filter((a) => a.id !== id));
   };
@@ -39,7 +41,7 @@ const Installation = () => {
               value={sortApps}
               onChange={(e) => setSortApps(e.target.value)}
             >
-              <option value="none">Sort By Price</option>
+              <option value="none">Sort By Size</option>
               <option value="size-asc">Low-&gt;High</option>
               <option value="size-desc">High-&gt;Low</option>
             </select>
@@ -48,9 +50,14 @@ const Installation = () => {
       </div>
       <div className="">
         {sortedApps().map((p) => (
-          <InsTalledApp handelRemove={handelRemove} key={p.id} p={p}></InsTalledApp>
+          <InsTalledApp
+            handelRemove={handelRemove}
+            key={p.id}
+            p={p}
+          ></InsTalledApp>
         ))}
       </div>
+      <ToastContainer />
     </div>
   );
 };
