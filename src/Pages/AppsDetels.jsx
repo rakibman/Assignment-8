@@ -1,10 +1,11 @@
 import React, { useState } from "react";
+import { useEffect} from "react";
 import { Link, useParams } from "react-router";
 import dawnloadimg from "../assets/icon-downloads.png";
 import starimg from "../assets/icon-ratings.png";
 import reviewimg from "../assets/icon-review.png";
 import Chart from "../Components/Others/Chart";
-import { updateApps } from "../Utills/LocalStorage";
+import { buttonCtl, updateApps } from "../Utills/LocalStorage";
 import { ToastContainer, toast } from "react-toastify";
 import ErrorPage from "./ErrorPage";
 import useData from "../Utills/useData";
@@ -14,18 +15,24 @@ const AppsDetels = () => {
   const { apps } = useData();
 
   const app = apps.find((a) => String(a.id) === id);
-  const [install, setInstall] = useState(true);
+  const [exist, setExist] = useState(false);
+  useEffect(() => {
+    const appe = localStorage.getItem("installed");
+    const appes = JSON.parse(appe);
+    const findApp = appes.find(a=> a.id == id)
+    if(findApp){
+      setExist(true)
+    }
+    console.log(findApp);
+  }, [id]);
   const handelInstall = (app) => {
+    
     // console.log(lcData);
     updateApps(app);
     toast("Apps Installed");
-    InstallCtl(app);
-  };
-  const InstallCtl = (app) => {
-    const lcsData = JSON.parse(localStorage.getItem("installed"));
-    const data = lcsData.some((a) => a.id !== app.id);
-    data ? setInstall(false) : setInstall(true);
-    // console.log(data);
+    const inst = buttonCtl();
+  
+    setExist(true)
   };
   return !app ? (
     <ErrorPage></ErrorPage>
@@ -63,11 +70,13 @@ const AppsDetels = () => {
             </div>
           </div>
           <Link
-            disabled={!install}
-            onClick={() => handelInstall(app)}
+            disabled={exist}
+            onClick={() => {
+              handelInstall(app), buttonCtl(app);
+            }}
             className="btn btn-success my-4"
           >
-            {install ? `Install Now (${app?.size} MB)` : "installed"}
+            {!exist ? `Install Now (${app?.size} MB)` : "installed"}
           </Link>
           <ToastContainer />
         </div>

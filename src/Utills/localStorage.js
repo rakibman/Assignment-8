@@ -30,3 +30,13 @@ export const romeveFromInstall = (id) => {
     console.log(err);
   }
 };
+export const buttonCtl = (app) => {
+  try {
+    const appe = localStorage.getItem("installed");
+    const appes = JSON.parse(appe)
+    const bppe = appes.some((a) => a.id === app.id);
+    return bppe
+  } catch (err) {
+    console.log(err);
+  }
+};

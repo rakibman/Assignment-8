@@ -1,4 +1,4 @@
-import { useState } from "react";
+import {  useState } from "react";
 import { loadApps, romeveFromInstall } from "../Utills/LocalStorage";
 import NofoundError from "./NofoundError";
 import InsTalledApp from "../Components/Others/InsTalledApp";
@@ -7,12 +7,14 @@ import { ToastContainer, toast } from "react-toastify";
 const Installation = () => {
   const [installedapp, setInstalledapp] = useState(() => loadApps());
   const [sortApps, setSortApps] = useState("none");
+  
 
   const handelRemove = (id) => {
     toast("Apps Installed");
     romeveFromInstall(id);
     setInstalledapp((prev) => prev.filter((a) => a.id !== id));
   };
+  
   if (!installedapp.length) return <NofoundError></NofoundError>;
 
   const sortedApps = () => {
