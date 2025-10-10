@@ -9,7 +9,7 @@ import AppsDetels from "../Pages/AppsDetels";
 export const router = createBrowserRouter([
   {
     path: "/",
-    Component: MainLayout, 
+    Component: MainLayout,
     children: [
       { path: "/", Component: Home },
       { path: "/apps", Component: Apps },

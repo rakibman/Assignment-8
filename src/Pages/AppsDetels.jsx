@@ -1,11 +1,11 @@
 import React, { useState } from "react";
-import { useEffect} from "react";
+import { useEffect } from "react";
 import { Link, useParams } from "react-router";
 import dawnloadimg from "../assets/icon-downloads.png";
 import starimg from "../assets/icon-ratings.png";
 import reviewimg from "../assets/icon-review.png";
 import Chart from "../Components/Others/Chart";
-import { buttonCtl, updateApps } from "../Utills/LocalStorage";
+import { updateApps } from "../Utills/LocalStorage";
 import { ToastContainer, toast } from "react-toastify";
 import ErrorPage from "./ErrorPage";
 import useData from "../Utills/useData";
@@ -19,20 +19,16 @@ const AppsDetels = () => {
   useEffect(() => {
     const appe = localStorage.getItem("installed");
     const appes = JSON.parse(appe);
-    const findApp = appes.find(a=> a.id == id)
-    if(findApp){
-      setExist(true)
-    }
-    console.log(findApp);
+    const findApp = appes.find((a) => a.id == id);
+    if (findApp) {
+      setExist(true);
+    } 
   }, [id]);
-  const handelInstall = (app) => {
-    
+  const handelInstall = (app) => { 
     // console.log(lcData);
     updateApps(app);
     toast("Apps Installed");
-    const inst = buttonCtl();
-  
-    setExist(true)
+    setExist(true);
   };
   return !app ? (
     <ErrorPage></ErrorPage>
@@ -71,9 +67,7 @@ const AppsDetels = () => {
           </div>
           <Link
             disabled={exist}
-            onClick={() => {
-              handelInstall(app), buttonCtl(app);
-            }}
+            onClick={() => handelInstall(app)}
             className="btn btn-success my-4"
           >
             {!exist ? `Install Now (${app?.size} MB)` : "installed"}

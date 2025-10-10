@@ -1,3 +1,5 @@
+import React from "react";
+
 export const loadApps = () => {
   try {
     const data = localStorage.getItem("installed");
@@ -26,16 +28,6 @@ export const romeveFromInstall = (id) => {
   try {
     const updatedApps = apps.filter((p) => p.id !== id);
     localStorage.setItem("installed", JSON.stringify(updatedApps));
-  } catch (err) {
-    console.log(err);
-  }
-};
-export const buttonCtl = (app) => {
-  try {
-    const appe = localStorage.getItem("installed");
-    const appes = JSON.parse(appe)
-    const bppe = appes.some((a) => a.id === app.id);
-    return bppe
   } catch (err) {
     console.log(err);
   }
