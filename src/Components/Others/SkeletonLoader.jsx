@@ -1,22 +1,16 @@
 import React from "react";
-
-const SkeletonLoader = ({ count = 6 }) => {
+import "../../../src/Loader.css";
+const SkeletonLoader = () => {
   return (
-    <div className="max-w-[1200px] mx-auto">
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-      {Array.from({ length: count }).map((_, i) => (
-        <div key={i} className="flex flex-col gap-4">
-          <div className="skeleton h-48 w-full"></div>
-          <div className="skeleton h-4 w-full"></div>
-          <div className="skeleton h-4 w-full"></div>
-          <div className="skeleton h-4 w-full"></div>
-          <div className="skeleton h-4 w-full"></div>
-          <div className="skeleton h-4 w-full"></div>
-          <div className="skeleton h-4 w-full"></div>
+    <>
+      <div className="loading-container">
+        <div className="loading-text">
+          L<div className="loading-spinner"></div>
+          OADING
         </div>
-      ))}
-    </div>
-    </div>
+      </div>
+    </>
+
   );
 };
 

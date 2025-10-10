@@ -1,4 +1,4 @@
-import {  useState } from "react";
+import { useEffect, useState } from "react";
 import { loadApps, romeveFromInstall } from "../Utills/LocalStorage";
 import NofoundError from "./NofoundError";
 import InsTalledApp from "../Components/Others/InsTalledApp";
@@ -8,7 +8,15 @@ import SkeletonLoader from "../Components/Others/SkeletonLoader";
 const Installation = () => {
   const [installedapp, setInstalledapp] = useState(() => loadApps());
   const [sortApps, setSortApps] = useState("none");
-  // const [spin, setSpin] = useState();
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 400);
+
+    return () => clearTimeout(timer);
+  }, []);
 
   const handelRemove = (id) => {
     toast("Apps Installed");
@@ -25,52 +33,49 @@ const Installation = () => {
       return [...installedapp].sort((a, b) => b.size - a.size);
     } else {
       return installedapp;
-      
     }
   };
   return (
     <>
-      {/* {spin ? (
+      {loading ? (
         <SkeletonLoader />
       ) : (
-        
-      )} */}
-      <div className="max-w-[1200px] mx-auto p-4">
-          <div>
-            <div className="text-center my-5">
-              <h1 className="text-3xl font-bold">Your Installed Apps</h1>
-              <p className="text-gray-500">
-                Explore All Trending Apps on the Market developed by us
-              </p>
-            </div>
-            <div className="flex justify-between">
-              <h1 className="font-semibold">
-                {installedapp.length} Apps Found
-              </h1>
-              <label className="from-control w-full max-w-xs">
-                <select
-                  className="select select-bordered"
-                  value={sortApps}
-                  onChange={(e) => setSortApps(e.target.value)}
-                >
-                  <option value="none">Sort By Size</option>
-                  <option value="size-asc">Low-&gt;High</option>
-                  <option value="size-desc">High-&gt;Low</option>
-                </select>
-              </label>
-            </div>
+        <div className="max-w-[1200px] mx-auto p-4">
+        <div>
+          <div className="text-center my-5">
+            <h1 className="text-3xl font-bold">Your Installed Apps</h1>
+            <p className="text-gray-500">
+              Explore All Trending Apps on the Market developed by us
+            </p>
           </div>
-          <div className="">
-            {sortedApps().map((p) => (
-              <InsTalledApp
-                handelRemove={handelRemove}
-                key={p.id}
-                p={p}
-              ></InsTalledApp>
-            ))}
+          <div className="flex justify-between">
+            <h1 className="font-semibold">{installedapp.length} Apps Found</h1>
+            <label className="from-control w-full max-w-xs">
+              <select
+                className="select select-bordered"
+                value={sortApps}
+                onChange={(e) => setSortApps(e.target.value)}
+              >
+                <option value="none">Sort By Size</option>
+                <option value="size-asc">Low-&gt;High</option>
+                <option value="size-desc">High-&gt;Low</option>
+              </select>
+            </label>
           </div>
-          <ToastContainer />
         </div>
+        <div className="">
+          {sortedApps().map((p) => (
+            <InsTalledApp
+              handelRemove={handelRemove}
+              key={p.id}
+              p={p}
+            ></InsTalledApp>
+          ))}
+        </div>
+        <ToastContainer />
+      </div>
+      )}
+      
     </>
   );
 };

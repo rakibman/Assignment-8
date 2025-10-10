@@ -1,6 +1,5 @@
-
-import { Link } from "react-router";
-import navLogo from '../../assets/logo.png'
+import { Link, NavLink } from "react-router";
+import navLogo from "../../assets/logo.png";
 
 const Navbar = () => {
   return (
@@ -28,37 +27,76 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            <Link className="mr-3 font-bold" to="/">
+            <NavLink
+              to="/"
+              className={({ isActive }) =>
+                isActive ? "font-bold text-[#9f62f2]" : "font-bold"
+              }
+            >
               Home
-            </Link>
-            <Link className="mr-3 font-bold" to="/apps">
+            </NavLink>
+            <NavLink
+              to="/apps"
+              className={({ isActive }) =>
+                isActive ? "font-bold text-[#9f62f2]" : "font-bold"
+              }
+            >
               Apps
-            </Link>
-            <Link className="mr-3 font-bold" to="/installation">
+            </NavLink>
+            <NavLink
+              to="/installation"
+              className={({ isActive }) =>
+                isActive ? "font-bold text-[#9f62f2]" : "font-bold"
+              }
+            >
               Installation
-            </Link>
+            </NavLink>
           </ul>
         </div>
-        <Link to={'/'}><div className="flex items-center">
+        <Link to={"/"}>
+          <div className="flex items-center">
             <img className="w-8" src={navLogo} alt="" />
             <h1 className="text-[#9f62f2] font-bold">HERO.IO</h1>
-        </div></Link>
+          </div>
+        </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal ">
-          <Link className="mr-3 font-bold" to="/">
+          <NavLink
+            to="/"
+            className={({ isActive }) =>
+              `mr-2 ${isActive ? "font-bold text-[#9f62f2]" : "font-bold"}`
+            }
+          >
             Home
-          </Link>
-          <Link className="mr-3 font-bold" to="/apps">
+          </NavLink>
+          <NavLink
+            to="/apps"
+            className={({ isActive }) =>
+              `mr-2 ${isActive ? "font-bold text-[#9f62f2]" : "font-bold"}`
+            }
+          >
             Apps
-          </Link>
-          <Link className="mr-3 font-bold" to="/installation">
+          </NavLink>
+          <NavLink
+            to="/installation"
+            className={({ isActive }) =>
+              `mr-2 ${isActive ? "font-bold text-[#9f62f2]" : "font-bold"}`
+            }
+          >
             Installation
-          </Link>
+          </NavLink>
         </ul>
       </div>
       <div className="navbar-end">
-        <Link target="_blank" to={'https://github.com/'} className="btn bg-linear-to-r from-[#632ee3] to-[#9f62f2]"> <i className="fa-brands fa-github"></i>Contribute</Link>
+        <Link
+          target="_blank"
+          to={"https://github.com/"}
+          className="btn bg-linear-to-r from-[#632ee3] to-[#9f62f2]"
+        >
+          {" "}
+          <i className="fa-brands fa-github"></i>Contribute
+        </Link>
       </div>
     </div>
   );

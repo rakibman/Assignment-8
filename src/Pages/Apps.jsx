@@ -15,7 +15,7 @@ const Apps = () => {
   return (
     <>
       {loading ? (
-        <SkeletonLoader count={20} />
+        <SkeletonLoader/>
       ) : (
         <div className="max-w-[1200px] mx-auto px-3 my-4">
           <div className="text-center my-5">
