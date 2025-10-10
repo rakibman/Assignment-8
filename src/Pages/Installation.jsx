@@ -1,4 +1,4 @@
-import { use, useState } from "react";
+import {  useState } from "react";
 import { loadApps, romeveFromInstall } from "../Utills/LocalStorage";
 import NofoundError from "./NofoundError";
 import InsTalledApp from "../Components/Others/InsTalledApp";
@@ -8,7 +8,7 @@ import SkeletonLoader from "../Components/Others/SkeletonLoader";
 const Installation = () => {
   const [installedapp, setInstalledapp] = useState(() => loadApps());
   const [sortApps, setSortApps] = useState("none");
-  const [spin, setSpin] = useState();
+  // const [spin, setSpin] = useState();
 
   const handelRemove = (id) => {
     toast("Apps Installed");
@@ -19,7 +19,6 @@ const Installation = () => {
   if (!installedapp.length) return <NofoundError></NofoundError>;
 
   const sortedApps = () => {
-    setSpin(true)
     if (sortApps === "size-asc") {
       return [...installedapp].sort((a, b) => a.size - b.size);
     } else if (sortApps === "size-desc") {
@@ -31,10 +30,12 @@ const Installation = () => {
   };
   return (
     <>
-      {spin ? (
+      {/* {spin ? (
         <SkeletonLoader />
       ) : (
-        <div className="max-w-[1200px] mx-auto">
+        
+      )} */}
+      <div className="max-w-[1200px] mx-auto p-4">
           <div>
             <div className="text-center my-5">
               <h1 className="text-3xl font-bold">Your Installed Apps</h1>
@@ -70,7 +71,6 @@ const Installation = () => {
           </div>
           <ToastContainer />
         </div>
-      )}
     </>
   );
 };

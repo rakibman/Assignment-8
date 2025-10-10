@@ -15,7 +15,7 @@ const Apps = () => {
   return (
     <>
       {loading ? (
-        <SkeletonLoader />
+        <SkeletonLoader count={20} />
       ) : (
         <div className="max-w-[1200px] mx-auto px-3 my-4">
           <div className="text-center my-5">
@@ -51,7 +51,6 @@ const Apps = () => {
               />
             </label>
           </div>
-
           {searchApps.length === 0 ? (
             <NofoundError></NofoundError>
           ) : (

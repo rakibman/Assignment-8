@@ -43,7 +43,7 @@ import { Area, Bar, CartesianGrid, ComposedChart, Legend, Line, ResponsiveContai
 const Chart = ({app}) => {
     const data = app?.ratings
     return (
-        <div className='h-[300px] md:h-[400px] w-[150px] md:w-[500px]'>
+        <div className='h-[400px] md:h-[300px] w-[200px] md:w-[500px]'>
        <ResponsiveContainer width="100%" height="100%">
         <ComposedChart
           layout="vertical"

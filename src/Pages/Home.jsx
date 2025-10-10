@@ -13,7 +13,7 @@ const Home = () => {
   return (
     <>
       {loading ? (
-        <SkeletonLoader />
+        <SkeletonLoader count={8} />
       ) : (
         <div className="max-w-[1280px] mx-auto">
           {/* Taitle section  */}

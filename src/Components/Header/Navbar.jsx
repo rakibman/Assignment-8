@@ -1,9 +1,8 @@
-import React, { useState } from "react";
+
 import { Link } from "react-router";
 import navLogo from '../../assets/logo.png'
 
 const Navbar = () => {
-  const [highlite,setHighlite] = useState(true)
   return (
     <div className="navbar bg-base-100 shadow-sm">
       <div className="navbar-start">
@@ -29,7 +28,7 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            <Link onClick={()=>setHighlite(false)} className="mr-3" to="/">
+            <Link className="mr-3 font-bold" to="/">
               Home
             </Link>
             <Link className="mr-3 font-bold" to="/apps">

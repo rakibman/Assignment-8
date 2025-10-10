@@ -3,27 +3,27 @@ import React from "react";
 const Footer = () => {
   return (
     <>
-      <div className="flex justify-between p-4 bg-black">
+      <div className="md:flex justify-between p-4 bg-black">
         <div className="text-white">
           <h1 className="font-bold">Apex App Builders</h1>
-          <div className="flex gap-3 my-3.5 ">
+          <div className="flex gap-3 md:my-3.5 my-7">
             <p>
-              <i class="fa-brands fa-twitter"></i>
+              <i className="fa-brands fa-twitter"></i>
             </p>
             <p>
-              <i class="fa-brands fa-facebook"></i>
+              <i className="fa-brands fa-facebook"></i>
             </p>
             <p>
-              <i class="fa-brands fa-instagram"></i>
+              <i className="fa-brands fa-instagram"></i>
             </p>
             <p>
-              <i class="fa-brands fa-linkedin"></i>
+              <i className="fa-brands fa-linkedin"></i>
             </p>
             <p>
-              <i class="fa-brands fa-google-play"></i>
+              <i className="fa-brands fa-google-play"></i>
             </p>
             <p>
-              <i class="fa-brands fa-app-store-ios"></i>
+              <i className="fa-brands fa-app-store-ios"></i>
             </p>
           </div>
         </div>
