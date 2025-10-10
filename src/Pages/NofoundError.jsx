@@ -4,8 +4,8 @@ import { Link } from "react-router";
 const NofoundError = () => {
   return (
     <div className="max-w-[1200px] mx-auto p-4 ">
-      <div className="w-[400px] mx-auto">
-        <img src={nofound} alt="" />
+      <div>
+        <img className="max-w-[300px] mx-auto" src={nofound} alt="" />
       </div>
       <div className="text-center my-3">
         <h1 className="text-4xl font-semibold">OPPS!! APP NOT FOUND</h1>

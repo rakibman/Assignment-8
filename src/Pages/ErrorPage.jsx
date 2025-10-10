@@ -6,7 +6,7 @@ const ErrorPage = () => {
     return (
         <div className='max-w-[1200px] mx-auto p-4 '>
             <div className='w-[400px] mx-auto'>
-                <img src={err404} alt="" />
+                <img className='max-w-[300px] mx-auto' src={err404} alt="" />
             </div>
             <div className='text-center'>
                 <h1 className='text-4xl font-bold'>Oops, page not found!</h1>
