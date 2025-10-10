@@ -19,7 +19,7 @@ const AppsDetels = () => {
   useEffect(() => {
     const appe = localStorage.getItem("installed");
     const appes = JSON.parse(appe);
-    const findApp = appes.find((a) => a.id == id);
+    const findApp = appes?.find((a) => a.id == id);
     if (findApp) {
       setExist(true);
     } 
